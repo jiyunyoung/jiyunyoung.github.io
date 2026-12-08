@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiyoung Yun</title>
+<meta name="description" content="Jiyoung Yun, Ph.D. candidate in Electrical and Computer Engineering at Seoul National University. Diffusion models, neural compression, information theory.">
+<style>
+  :root {
+    --text: #1c1c1c;
+    --muted: #5f6368;
+    --bg: #ffffff;
+    --link: #1a5fb4;
+    --rule: #e3e3e3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #e6e6e6;
+      --muted: #a0a4a8;
+      --bg: #16181a;
+      --link: #8ab4f8;
+      --rule: #2e3236;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 17px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.25rem 4rem;
+  }
+  h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 2.75rem 0 0.9rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 1rem; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  .top {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+  }
+  .photo {
+    width: 140px;
+    height: auto;
+    flex: none;
+    border-radius: 6px;
+    background: var(--rule);
+  }
+  @media (max-width: 540px) {
+    .top { flex-direction: column; align-items: flex-start; gap: 1.1rem; }
+    .photo { width: 110px; }
+  }
+  .role { color: var(--muted); margin: 0 0 1rem; }
+  .links {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  ol.pubs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  ol.pubs li { margin: 0 0 1.35rem; }
+  .title { font-weight: 600; display: block; }
+  .authors, .venue { display: block; }
+  .venue { color: var(--muted); font-style: italic; }
+  .pub-links {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 0.15rem;
+  }
+  .pub-links a + a { margin-left: 0.8rem; }
+  .me { font-weight: 600; }
+  .note { color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <header class="top">
+    <img class="photo" src="photo.jpg" alt="Jiyoung Yun" width="420" height="560">
+    <div>
+    <h1>Jiyoung Yun</h1>
+    <p class="role">Ph.D. candidate, Electrical and Computer Engineering<br>Seoul National University</p>
+    <ul class="links">
+      <!-- After graduation, change this to jyyun423@gmail.com -->
+      <li><a href="mailto:jyyun423@snu.ac.kr">Email</a></li>
+      <!-- TODO: add your CV to the repository as cv.pdf -->
+      <li><a href="cv.pdf">CV</a></li>
+      <li><a href="https://scholar.google.com/citations?user=SvywybgAAAAJ">Google Scholar</a></li>
+      <li><a href="https://github.com/jiyunyoung">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/jiyoung-yun-5753a137a">LinkedIn</a></li>
+    </ul>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      I am a Ph.D. candidate at Seoul National University with a background in
+      information theory. I work on diffusion models and neural compression,
+      alongside my research in wireless communications. I was a visiting
+      researcher at the University of Texas at Austin and expect to finish my
+      Ph.D. in 2027.
+    </p>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <ol class="pubs">
+
+      <li>
+        <span class="title">Structured Masked Diffusion for Shared-Codebook Unsourced Random Access Decoding</span>
+        <span class="authors">Taekyun Lee*, <span class="me">Jiyoung Yun</span>*, Jeffrey G. Andrews, Hyeji Kim</span>
+        <span class="venue">NeurIPS 2026</span>
+        <span class="pub-links">
+          <a href="https://arxiv.org/abs/2605.26580">arXiv</a>
+          <a href="https://github.com/jiyunyoung/CIDER">Code</a>
+        </span>
+      </li>
+
+      <li>
+        <span class="title">Array Configuration and Scaling Laws in Near-Field Uplink Multiuser MIMO</span>
+        <span class="authors"><span class="me">Jiyoung Yun</span>, Wan Choi, Jeffrey G. Andrews</span>
+        <span class="venue">IEEE Journal on Selected Areas in Information Theory, vol. 7, 2026</span>
+        <span class="pub-links">
+          <a href="https://doi.org/10.1109/JSAIT.2026.3674909">DOI</a>
+        </span>
+      </li>
+
+      <li>
+        <span class="title">Finite-Aperture Eigenvalue Characterization and Hybrid Beamforming for Near-Field MIMO</span>
+        <span class="authors"><span class="me">Jiyoung Yun</span>, Hojun Rho, Wan Choi</span>
+        <span class="venue">Under review, 2026</span>
+      </li>
+
+      <li>
+        <span class="title">Erasure Correcting Blind Detection in Unsourced Random Access for Grant-free Massive Connections</span>
+        <span class="authors"><span class="me">Jiyoung Yun</span>, Wan Choi</span>
+        <span class="venue">IEEE Transactions on Wireless Communications, vol. 23, no. 3, pp. 2428&ndash;2439, 2024</span>
+        <span class="pub-links">
+          <a href="https://doi.org/10.1109/TWC.2023.3299282">DOI</a>
+        </span>
+      </li>
+
+      <!-- TODO: add workshop papers and preprints here, using the same block:
+      <li>
+        <span class="title">Title</span>
+        <span class="authors"><span class="me">Jiyoung Yun</span>, Co-author</span>
+        <span class="venue">Venue, year</span>
+        <span class="pub-links"><a href="">arXiv</a></span>
+      </li>
+      -->
+
+    </ol>
+    <p class="note">* Equal contribution.</p>
+  </section>
+
+</main>
+</body>
+</html>
